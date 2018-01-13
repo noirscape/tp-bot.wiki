@@ -26,6 +26,6 @@ Provides a link to the ThemePlaza FAQ [gist](https://gist.github.com/wrathsoffir
 
 ## ThemePlaza
 
-### `[p]theme_id`
+### `[p]theme_id <tid>`
 
 Query a theme by it's ID and display a link + info about the theme based on it's metadata.
